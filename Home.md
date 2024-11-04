@@ -2,7 +2,7 @@
 
 <br/>
 
-![image](https://github.com/user-attachments/assets/d1ee8017-c8d5-40b0-8b2f-08b7491a4d62)
+![logo2](https://github.com/user-attachments/assets/c5688bf2-ea5b-4190-be27-be52b52a5be9)
 
 ## ✔️ 기술 스택
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
