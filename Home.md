@@ -15,3 +15,4 @@
 ### [프로젝트 일정](https://github.com/ormcamp-fe-3rd/space_var/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9D%BC%EC%A0%95) 👈
 ### [팀 컨벤션](https://github.com/ormcamp-fe-3rd/space_var/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98) 👈 
 ### [기능 구현시 어려웠던 부분 해결 과정](https://github.com/ormcamp-fe-3rd/space_var/wiki/%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84%EC%8B%9C-%EC%96%B4%EB%A0%A4%EC%9B%A0%EB%8D%98-%EB%B6%80%EB%B6%84-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95) 👈
+### [회의록](https://github.com/ormcamp-fe-3rd/space-var/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D) 👈
